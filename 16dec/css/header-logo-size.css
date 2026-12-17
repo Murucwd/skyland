@@ -1,0 +1,11 @@
+.c-header[data-cid] .logo_anchor {
+	height: 36px !important;
+	width: 120px !important;
+}
+
+@container main (min-width: 1024px) {
+	.c-header[data-cid] .logo_anchor {
+		height: 81px !important;
+		width: 270px !important;
+	}
+}

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcdrs_wp_theme=self.webpackChunkcdrs_wp_theme||[]).push([[456],{2630:function(e,t,n){n.r(t),t.default={debug:!1,inview:{elements:".inview-element, .text p, .text ul, .text ol"}}}}]);
