@@ -1,11 +1,37 @@
 .c-header[data-cid] .logo_anchor {
-	height: 36px !important;
-	width: 120px !important;
+	align-items: center;
+	display: flex;
+	height: 70px !important;
+	justify-content: flex-start;
+	width: 160px !important;
 }
 
-@container main (min-width: 1024px) {
+@media (min-width: 1024px) {
 	.c-header[data-cid] .logo_anchor {
-		height: 81px !important;
-		width: 270px !important;
+		height: 100px !important;
+		width: 220px !important;
 	}
+}
+
+.c-header[data-cid] .logo_anchor > img {
+	display: block;
+	height: auto !important;
+	max-height: 64px !important;
+	max-width: 140px !important;
+	object-fit: contain;
+	width: auto !important;
+}
+
+@media (min-width: 1024px) {
+	.c-header[data-cid] .logo_anchor > img {
+		max-height: 96px !important;
+		max-width: 200px !important;
+	}
+}
+
+.c-footer[data-cid] .footer-logos .footer-logo img {
+	height: auto !important;
+	max-height: 52px !important;
+	max-width: 160px !important;
+	width: auto !important;
 }

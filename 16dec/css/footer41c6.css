@@ -332,7 +332,7 @@
 
     .footer-contact {
         h3 {
-            color: var(--color--5);
+            color: var(--color--1)!important;
             font-family: var(--family--1);
             font-size: .875rem;
             font-weight: 300;
@@ -395,11 +395,10 @@
             -webkit-text-decoration: none;
             text-decoration: none;
             transition: color .3s ease;
-            color:var(--color--1);
 
             @media (hover:hover) and (pointer:fine) {
                 &:hover {
-                    color: #A9681C
+                    color: #01b6f6
                 }
             }
         }
@@ -525,10 +524,9 @@
     .site-credit {
         color: hsla(0, 0%, 100%, .5);
         font-family: var(--family--1);
-        font-size: .75rem;
+        font-size: .80rem;
         margin-bottom: 0;
         text-align: center;
-        text-transform: uppercase;
 
         @media (min-width:1024px) {
             text-align: left
@@ -685,27 +683,5 @@
 
 .footer-large-links a,
 .footer-sitemap a:hover {
-    color: #a9681c !important
-}
-
-/* Keep the Projects footer links in a compact two-column list. */
-.footer-nav>.footer-sitemap:nth-child(3) ul {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(120px, 1fr));
-    column-gap: 24px;
-    row-gap: 4px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
-
-.footer-nav>.footer-sitemap:nth-child(3) li {
-    margin: 0 0 6px;
-}
-
-.footer-logos .footer-logo img {
-    height: 64px !important;
-    max-height: 64px;
-    object-fit: contain;
-    width: auto !important;
+    color: #01b6f6 !important
 }

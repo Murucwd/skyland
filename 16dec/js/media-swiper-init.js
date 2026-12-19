@@ -25,8 +25,14 @@
 			return slide.classList.contains('swiper-slide');
 		});
 
-		if (originalSlides.length < 2) {
+		if (originalSlides.length === 0) {
 			return;
+		}
+
+		if (originalSlides.length === 2) {
+			originalSlides.forEach(function (slide) {
+				wrapper.appendChild(slide.cloneNode(true));
+			});
 		}
 
 		const paginationElements = Array.from(block.querySelectorAll('.desktop-pagination, .mobile-pagination'));
@@ -53,7 +59,7 @@
 		let swiper;
 
 		function updatePagination(instance) {
-			const activeIndex = instance.realIndex;
+			const activeIndex = instance.realIndex % originalSlides.length;
 			paginationElements.concat(slidePaginationElements).forEach(function (pagination) {
 				Array.from(pagination.children).forEach(function (bullet, index) {
 					const isActive = index === activeIndex;
@@ -76,7 +82,7 @@
 			slidesPerView: 'auto',
 			centeredSlides: true,
 			spaceBetween: 0,
-			loop: true,
+			loop: originalSlides.length > 1,
 			speed: 700,
 			on: {
 				slideChange: function () {

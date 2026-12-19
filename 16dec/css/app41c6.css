@@ -1,6 +1,6 @@
 .swup-circle-overlay {
     aspect-ratio: 1/1;
-    background-color: #A9681C;
+    background-color: #01b6f6;
     border-radius: 50%;
     height: auto;
     left: 50%;
@@ -21,6 +21,88 @@
     @media (orientation:landscape) {
         min-width: 100vw
     }
+}
+
+/* Small dot accents */
+.thumbnails_item::after,
+.desktop_pagination .dot,
+.swiper-pagination-bullet {
+	border-color: #01b6f6 !important;
+}
+
+.thumbnails_item.is-active::after,
+.desktop_pagination .dot.active,
+.swiper-pagination-bullet-active {
+	background-color: #01b6f6 !important;
+}
+
+.desktop-nav-item.is-active,
+.header_popup .item_btn.is-active,
+.c-footer .footer-nav a.is-active {
+	color: #01b6f6 !important;
+}
+
+/* Keep project slides consistent, with adjacent slides visible. */
+body.single-project .c-media-swiper[data-cid] .swiper {
+	padding-left: 0 !important;
+	padding-right: 0 !important;
+}
+
+body.single-project .c-media-swiper[data-cid] .swiper-slide {
+	aspect-ratio: 1.1 / 1 !important;
+	height: calc(100vh - 165px)!important;
+	margin: 0 8px!important;
+	width: 50% !important;
+        background: #d6b684;
+        padding:10px;
+}
+
+@media (max-width: 769px) {
+	body.single-project .c-media-swiper[data-cid] .swiper-slide {
+		width: 60% !important;
+	}
+}
+
+body.single-project .c-media-swiper[data-cid] .swiper-slide img.background-image {
+	height: calc(100vh - -35px)!important;
+    inset: 0 !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+    position: absolute !important;
+    width: 100% !important;
+    padding: 10px;
+}
+
+.career-build .heading,
+.career-build .text {
+	color: var(--color--2) !important;
+}
+
+.career-build .button.u-btn--1.-primary {
+	background-color: var(--color--1);
+	border-color: var(--color--1);
+	color: #fff;
+	--background-color-hover: #000;
+	--border-color-hover: #000;
+	--color-hover: #fff;
+}
+
+.career-build .button.u-btn--1.-primary .btn_label {
+	color: #fff;
+}
+
+.managing-director-message .heading {
+	color: #01b6f6 !important;
+	        font-size: max(1.125rem, min(calc(1.125rem + (var(--cw) - 26.25rem) / 1200 * 4), 1.375rem)) !Important;
+	font-weight: 700 !important;
+        letter-spacing: 1px;
+}
+
+.managing-director-message .managing-director-author {
+	color: #01b6f6 !important;
+	font-weight: 700 !important;
+            font-size: max(1.125rem, min(calc(1.125rem + (var(--cw) - 26.25rem) / 1200 * 4), 1.375rem)) !important;
+                letter-spacing: 1px;
 }
 
 .swup-circle-overlay.is-animating-in,
@@ -347,7 +429,7 @@ html.lenis body {
 
 .mf-cursor-text {
     align-items: center;
-    background: rgba(var(--rgb--1), .9);
+    background: var(--color--1);
     border-radius: 100%;
     color: #fff;
     display: flex;
@@ -441,7 +523,7 @@ html.is-animating .mf-cursor:before {
 }
 
 :root {
-    --color--1: #A9681C;
+    --color--1: #01b6f6;
     --color--2: #0e232d;
     --color--3: #0e232d;
     --color--4: #525c5e;
@@ -753,10 +835,10 @@ main[data-load-container] {
     align-items: center;
     background-color: transparent;
     background-color: var(--background-color);
-    border: 1px solid #A9681C;
+    border: 1px solid #01b6f6;
     border: 1px solid var(--border-color);
     border-radius: 100px;
-    color: #A9681C;
+    color: #01b6f6;
     color: var(--color);
     display: inline-flex;
     justify-content: center;
@@ -867,13 +949,13 @@ main[data-load-container] {
     --color: var(--color--1);
     --color-hover: var(--color);
     align-items: center;
-    background-color: #A9681C;
+    background-color: #01b6f6;
     background-color: var(--background-color);
     background: var(--color--1);
     border: 1px solid #fff;
     border: 1px solid var(--border-color);
     border-radius: 100px;
-    color: #A9681C;
+    color: #01b6f6;
     color: var(--color);
     display: inline-flex;
     justify-content: center;
@@ -953,11 +1035,11 @@ main[data-load-container] {
     }
 
     &.-primary:after {
-        background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='25' height='25' fill='none' viewBox='0 0 25 25'%3E%3Ccircle cx='12.5' cy='12.5' r='12.5' fill='%23fff'/%3E%3Cpath fill='%23A9681C' d='M12.707 7.356a1.178 1.178 0 1 0 0-2.356 1.178 1.178 0 0 0 0 2.356M15.76 10.444a1.178 1.178 0 1 0 0-2.357 1.178 1.178 0 0 0 0 2.357M18.823 13.318a1.178 1.178 0 1 0 0-2.357 1.178 1.178 0 0 0 0 2.357M13.428 13.318a1.178 1.178 0 1 0 0-2.357 1.178 1.178 0 0 0 0 2.357M9.303 13.318a1.178 1.178 0 1 0 0-2.357 1.178 1.178 0 0 0 0 2.357M5.178 13.318a1.178 1.178 0 1 0 0-2.357 1.178 1.178 0 0 0 0 2.357M15.76 16.537a1.178 1.178 0 1 0 0-2.356 1.178 1.178 0 0 0 0 2.356M12.707 19.67a1.178 1.178 0 1 0 0-2.357 1.178 1.178 0 0 0 0 2.356'/%3E%3C/svg%3E")
+        background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='25' height='25' fill='none' viewBox='0 0 25 25'%3E%3Ccircle cx='12.5' cy='12.5' r='12.5' fill='%23fff'/%3E%3Cpath fill='%2301b6f6' d='M12.707 7.356a1.178 1.178 0 1 0 0-2.356 1.178 1.178 0 0 0 0 2.356M15.76 10.444a1.178 1.178 0 1 0 0-2.357 1.178 1.178 0 0 0 0 2.357M18.823 13.318a1.178 1.178 0 1 0 0-2.357 1.178 1.178 0 0 0 0 2.357M13.428 13.318a1.178 1.178 0 1 0 0-2.357 1.178 1.178 0 0 0 0 2.357M9.303 13.318a1.178 1.178 0 1 0 0-2.357 1.178 1.178 0 0 0 0 2.357M5.178 13.318a1.178 1.178 0 1 0 0-2.357 1.178 1.178 0 0 0 0 2.357M15.76 16.537a1.178 1.178 0 1 0 0-2.356 1.178 1.178 0 0 0 0 2.356M12.707 19.67a1.178 1.178 0 1 0 0-2.357 1.178 1.178 0 0 0 0 2.356'/%3E%3C/svg%3E")
     }
 
     &.-secondary:after {
-        background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='25' height='25' fill='none' viewBox='0 0 25 25'%3E%3Ccircle cx='12.5' cy='12.5' r='12.5' fill='%23fff' transform='rotate(-90 12.5 12.5)'/%3E%3Cpath fill='%23A9681C' d='M5.356 12.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M9.356 12.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M13.356 8.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M13.356 12.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M13.356 16.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M13.356 20.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M13.356 4.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M17.356 12.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M21.356 12.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0'/%3E%3C/svg%3E")
+        background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='25' height='25' fill='none' viewBox='0 0 25 25'%3E%3Ccircle cx='12.5' cy='12.5' r='12.5' fill='%23fff' transform='rotate(-90 12.5 12.5)'/%3E%3Cpath fill='%2301b6f6' d='M5.356 12.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M9.356 12.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M13.356 8.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M13.356 12.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M13.356 16.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M13.356 20.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M13.356 4.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M17.356 12.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0M21.356 12.178a1.178 1.178 0 1 0-2.356 0 1.178 1.178 0 0 0 2.356 0'/%3E%3C/svg%3E")
     }
 }
 
@@ -1408,7 +1490,7 @@ main[data-load-container] {
 
     &.is-static {
         background-color: transparent;
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='38' fill='none' viewBox='0 0 38 38'%3E%3Cpath fill='%A9681C' d='M1 0C.45 0 0 .45 0 1s.45 1 1 1 1-.45 1-1-.45-1-1-1Z'/%3E%3C/svg%3E");
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='38' fill='none' viewBox='0 0 38 38'%3E%3Cpath fill='%01b6f6' d='M1 0C.45 0 0 .45 0 1s.45 1 1 1 1-.45 1-1-.45-1-1-1Z'/%3E%3C/svg%3E");
         background-position: 0 0;
         background-repeat: repeat;
         background-size: 38px 38px;
@@ -1481,7 +1563,7 @@ main[data-load-container] {
 
     .item_logo {
         align-items: center;
-        background: transparent url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='56' fill='none'%3E%3Cpath fill='%23fff' d='M.96 53.226 0 36.756h.785C2.617 45.51 8.721 54.093 14.564 55.22V56C8.982 55.566 3.226 54.266.959 53.226Zm17.18 2.687v-.78c5.581-.433 10.029-3.64 10.029-10.489 0-5.634-4.535-8.582-12.384-12.743C8.634 28.087 1.046 23.492 1.046 14.91 1.046 5.808 9.244.694 17.268.087v.78c-4.797.433-7.413 3.38-7.413 8.582 0 6.415 5.32 8.929 12.994 13.177 7.5 4.074 14.302 7.801 14.302 17.25 0 11.443-10.29 15.517-19.011 16.037m15.348-40.569C31.483 8.149 27.994 1.908 20.93.78V0c3.314 0 9.855 1.127 12.645 2.08l.698 13.264z'/%3E%3Cpath fill='%23A9681C' d='M45.048 55.09q-.953.91-2.418.91t-2.419-.947q-.952-.945-.952-2.33 0-1.455.952-2.404.952-.946 2.419-.947 1.465.001 2.418.947.951.947.952 2.404 0 1.456-.952 2.367'/%3E%3C/svg%3E") no-repeat 50% /contain;
+        background: transparent url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='56' fill='none'%3E%3Cpath fill='%23fff' d='M.96 53.226 0 36.756h.785C2.617 45.51 8.721 54.093 14.564 55.22V56C8.982 55.566 3.226 54.266.959 53.226Zm17.18 2.687v-.78c5.581-.433 10.029-3.64 10.029-10.489 0-5.634-4.535-8.582-12.384-12.743C8.634 28.087 1.046 23.492 1.046 14.91 1.046 5.808 9.244.694 17.268.087v.78c-4.797.433-7.413 3.38-7.413 8.582 0 6.415 5.32 8.929 12.994 13.177 7.5 4.074 14.302 7.801 14.302 17.25 0 11.443-10.29 15.517-19.011 16.037m15.348-40.569C31.483 8.149 27.994 1.908 20.93.78V0c3.314 0 9.855 1.127 12.645 2.08l.698 13.264z'/%3E%3Cpath fill='%2301b6f6' d='M45.048 55.09q-.953.91-2.418.91t-2.419-.947q-.952-.945-.952-2.33 0-1.455.952-2.404.952-.946 2.419-.947 1.465.001 2.418.947.951.947.952 2.404 0 1.456-.952 2.367'/%3E%3C/svg%3E") no-repeat 50% /contain;
         display: inline-flex;
         height: 56px;
         width: 46px
@@ -1793,6 +1875,9 @@ main[data-load-container] {
   object-position: bottom !important;
 }
 
-.background-image {
+.dark-bg {
     opacity: 0.5;
+}
+select#sector option {
+    background: #0e232d;
 }
